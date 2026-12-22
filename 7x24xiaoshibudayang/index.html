@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7x24小时不打烊服务_全天候客服保障_全年无休在线支持</title>
+<meta name="description" content="星衡云服提供7x24小时不打烊服务，全年无休在线客服、运维值守与快速响应机制，为电商、金融、物流等行业提供全天候业务连续性保障。">
+<meta name="keywords" content="7x24小时不打烊服务,全天候客服,全年无休在线支持,7x24运维值守,业务连续性保障">
+<meta name="author" content="星衡云服">
+<meta property="og:title" content="7x24小时不打烊服务_全天候客服保障_全年无休在线支持">
+<meta property="og:description" content="全年无休的7x24小时不打烊服务，覆盖咨询、值守、故障响应与夜间巡检，让业务永不断线。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --brand:#1b5cff;
+  --brand-dark:#0b3bc4;
+  --brand-soft:#e8efff;
+  --accent:#00b894;
+  --accent-dark:#008f72;
+  --ink:#16203a;
+  --ink-2:#3a4666;
+  --muted:#68739b;
+  --line:#dfe5f5;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,42,110,.08);
+  --shadow-lg:0 18px 50px rgba(21,42,110,.14);
+  --warn:#ff6b4a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:70px;flex-wrap:wrap;padding:0.4rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 0 rgba(0,184,148,.6);animation:pulse 2.2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(0,184,148,.55)}
+  70%{box-shadow:0 0 0 12px rgba(0,184,148,0)}
+  100%{box-shadow:0 0 0 0 rgba(0,184,148,0)}
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-size:.95rem;font-weight:600;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto;align-items:center}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:var(--accent);color:#fff !important;padding:.55rem 1rem !important;border-radius:10px;
+}
+.nav-cta:hover{background:var(--accent-dark) !important;color:#fff !important}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#0b3bc4 0%,#1b5cff 48%,#00b894 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 45%),
+             radial-gradient(circle at 8% 85%,rgba(0,184,148,.35),transparent 42%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:clamp(1.5rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,7vw,5rem) 0;
+}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.92);margin:0 0 1.6rem;max-width:44ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.hero-badge{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.38rem .8rem;border-radius:999px;font-size:.85rem;font-weight:600;backdrop-filter:blur(6px);
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.btn-primary:hover{box-shadow:0 14px 34px rgba(0,0,0,.26)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 60px rgba(4,20,70,.35);
+  border:1px solid rgba(255,255,255,.28);background:#fff;
+}
+.hero-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+
+/* ===== Status strip ===== */
+.status-strip{
+  background:#fff;border-bottom:1px solid var(--line);
+}
+.status-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;
+}
+.status-item{display:flex;gap:.75rem;align-items:flex-start;padding:.4rem .2rem}
+.status-item .ico{
+  flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;font-weight:800;
+}
+.status-item h3{margin:0;font-size:1rem}
+.status-item p{margin:.15rem 0 0;font-size:.86rem;color:var(--muted);line-height:1.6}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .8rem;line-height:1.3}
+.section-head p{margin:0;color:var(--muted);font-size:1.02rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent-dark);background:rgba(0,184,148,.12);padding:.3rem .7rem;border-radius:8px;margin-bottom:.9rem;
+}
+.alt-bg{background:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .3rem .3rem 1rem;min-width:min(260px,100%)}
+.search-box input{border:0;outline:0;font-size:.92rem;flex:1;min-width:0;padding:.35rem 0;background:transparent;color:var(--ink)}
+.search-box button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:700}
+.search-box button:hover{background:var(--brand-dark)}
+.filter-hint{font-size:.88rem;color:var(--muted);margin:0 0 1rem;min-height:1.3em}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c5d3ff}
+.card-img{position:relative;overflow:hidden;background:#e9eeff}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.76rem;font-weight:800;padding:.28rem .7rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.1rem;line-height:1.45}
+.card-body p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem;line-height:1.7;flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;border-top:1px dashed var(--line);padding-top:.8rem;font-size:.85rem;color:var(--muted)}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-soft);
+  border:0;color:var(--brand-dark);font-weight:700;font-size:.85rem;padding:.35rem .75rem;border-radius:999px;transition:.2s;
+}
+.like-btn:hover{background:#d5e2ff}
+.like-btn.liked{background:#ffe9e4;color:#d6452a}
+.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  color:var(--ink-2);font-weight:700;font-size:.85rem;padding:.35rem .75rem;border-radius:999px;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent-dark)}
+.fav-btn.faved{background:rgba(0,184,148,.14);border-color:var(--accent);color:var(--accent-dark)}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.stat{
+  background:linear-gradient(160deg,#ffffff,#eef2ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem 1.2rem;text-align:center;transition:.25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat .num{font-size:clamp(1.6rem,3.2vw,2.2rem);font-weight:800;color:var(--brand-dark);line-height:1.2}
+.stat .num span{font-size:.7em;color:var(--accent-dark)}
+.stat p{margin:.4rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:2.2rem}
+.timeline::before{content:"";position:absolute;left:.65rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.7rem 1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.86rem;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item:last-child{padding-bottom:0}
+.tl-item time{display:inline-block;font-size:.82rem;font-weight:800;color:var(--accent-dark);letter-spacing:1px;margin-bottom:.25rem}
+.tl-item h3{margin:0 0 .35rem;font-size:1.05rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;align-items:center;gap:.8rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .mark{
+  margin-left:auto;flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:.25s;
+}
+.faq-item.open .faq-q{background:var(--brand-soft)}
+.faq-item.open .faq-q .mark{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;line-height:1.8}
+
+/* quote / cta */
+.cta-band{
+  background:linear-gradient(120deg,#16203a,#22347a 60%,#0f6d5e);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .8rem}
+.cta-band p{margin:0 0 1.5rem;color:rgba(255,255,255,.85)}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.cta-side{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.3rem}
+.cta-side h3{margin:0 0 .8rem;font-size:1.05rem}
+.cta-side li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:rgba(255,255,255,.9);padding:.3rem 0}
+.cta-side li::before{content:"✓";color:#5ef2c6;font-weight:800}
+
+/* news list */
+.news-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.news-main img{aspect-ratio:16/8;object-fit:cover;width:100%}
+.news-main .body{padding:1.4rem 1.5rem 1.6rem}
+.news-main h3{margin:.4rem 0 .6rem;font-size:1.25rem;line-height:1.45}
+.news-main p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+.news-side{display:grid;gap:1rem;align-content:start}
+.news-mini{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.15rem;
+  transition:.22s;display:block;
+}
+.news-mini:hover{border-color:#c5d3ff;box-shadow:var(--shadow);transform:translateY(-3px);text-decoration:none}
+.news-mini time{font-size:.8rem;color:var(--accent-dark);font-weight:800;letter-spacing:.5px}
+.news-mini h4{margin:.35rem 0 .35rem;font-size:1rem;color:var(--ink);line-height:1.5}
+.news-mini p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#0f1830;color:#c2cbe6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer a{color:#c2cbe6;font-size:.92rem;display:inline-block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.92rem;line-height:1.8;color:#9aa7c9;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;color:#8b98b9;
+}
+.footer-live{display:flex;gap:.5rem;align-items:center;font-size:.85rem;color:#8b98b9}
+.footer-live .dot{width:8px;height:8px;border-radius:50%;background:#28e0a8;animation:pulse 2s infinite}
+
+/* floating tools */
+.toolbar{
+  position:fixed;right:clamp(.7rem,2vw,1.5rem);bottom:clamp(.9rem,3vw,1.8rem);
+  display:flex;flex-direction:column;gap:.6rem;z-index:90;
+}
+.tool-btn{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1rem;font-weight:800;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:.22s;
+}
+.tool-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-3px)}
+.tool-btn.to-top{opacity:0;pointer-events:none}
+.tool-btn.to-top.show{opacity:1;pointer-events:auto}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:#16203a;color:#fff;padding:.75rem 1.3rem;border-radius:12px;font-size:.92rem;font-weight:600;
+  box-shadow:0 16px 40px rgba(0,0,0,.28);z-index:120;opacity:0;transition:transform .3s,opacity .3s;
+  max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,18,44,.6);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden;animation:pop .26s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-head{
+  padding:1.1rem 1.3rem;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:.8rem;
+}
+.modal-head h3{margin:0;font-size:1.08rem}
+.modal-head .close{margin-left:auto;border:0;background:var(--brand-soft);color:var(--brand-dark);
+  width:34px;height:34px;border-radius:10px;font-size:1rem;font-weight:800}
+.modal-body{padding:1.3rem;color:var(--ink-2);font-size:.95rem;line-height:1.8}
+.modal-body .author-row{display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+.modal-body .author-row img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--brand-soft)}
+.modal-body .field{margin-bottom:.9rem}
+.modal-body label{display:block;font-weight:700;font-size:.9rem;color:var(--ink);margin-bottom:.35rem}
+.modal-body input,.modal-body textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.93rem;
+  color:var(--ink);background:#fbfcff;
+}
+.modal-body input:focus,.modal-body textarea:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.modal-foot{padding:0 1.3rem 1.3rem;display:flex;gap:.7rem;justify-content:flex-end}
+.modal-foot .btn{padding:.65rem 1.3rem}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-brand:hover{background:var(--brand-dark)}
+.btn-line{background:#fff;color:var(--ink-2);border:1px solid var(--line)}
+.btn-line:hover{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1;max-width:640px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .status-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:64px}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;gap:.2rem;padding:.7rem clamp(1rem,4vw,2rem) 1.1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .9rem;font-size:1rem}
+  .header-inner{position:relative}
+  .cards{grid-template-columns:1fr}
+  .status-grid{grid-template-columns:1fr}
+  .search-box{width:100%;margin-left:0}
+  .timeline{padding-left:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero h1{font-size:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星衡云服 首页">
+      <span class="dot" aria-hidden="true"></span>星衡云服
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#services" class="active">服务矩阵</a>
+      <a href="#strength">值守实力</a>
+      <a href="#process">响应流程</a>
+      <a href="#news">行业动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">接入咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">7x24小时不打烊服务，让业务在任何时刻都有回应</h1>
+        <p class="lead">星衡云服以全年无休的值守体系承接咨询、运维与应急响应。无论凌晨两点还是法定假日，客户只需一个入口，就能获得可追踪、可闭环的实时支持。</p>
+        <div class="hero-badges">
+          <span class="hero-badge">全年无休在线</span>
+          <span class="hero-badge">平均 38 秒首次响应</span>
+          <span class="hero-badge">夜间值守团队 1,200+</span>
+          <span class="hero-badge">7×24 故障闭环</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约接入方案</a>
+          <a class="btn btn-ghost" href="#services">查看服务矩阵</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70"
+             alt="夜间值守团队在7x24小时不打烊服务坐席中心协同监控业务运行状态" width="1000" height="800" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <div class="status-strip">
+    <div class="wrap status-grid">
+      <div class="status-item">
+        <div class="ico" aria-hidden="true">24</div>
+        <div>
+          <h3>在线不断线</h3>
+          <p>全年 365 天坐席在线，节假日排班不降级，夜间同样保持标准人力配置。</p>
+        </div>
+      </div>
+      <div class="status-item">
+        <div class="ico" aria-hidden="true">38</div>
+        <div>
+          <h3>38 秒首响</h3>
+          <p>工单进入系统即自动派发，平均 38 秒完成首次人工响应与场景确认。</p>
+        </div>
+      </div>
+      <div class="status-item">
+        <div class="ico" aria-hidden="true">★</div>
+        <div>
+          <h3>三级升级</h3>
+          <p>一线处理未闭环自动升级至二线与专家团队，升级链路全程留痕可回溯。</p>
+        </div>
+      </div>
+      <div class="status-item">
+        <div class="ico" aria-hidden="true">✓</div>
+        <div>
+          <h3>结果可查</h3>
+          <p>每次服务形成完整记录，恢复时间、责任人与改进建议同步回传客户。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" class="alt-bg" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Service Matrix</span>
+        <h2 id="servicesTitle">7x24小时不打烊服务覆盖的六类场景</h2>
+        <p>不打烊不等于简单加班排班。我们把全天候能力拆解为可度量、可交接、可复盘的六大服务单元，按业务重要级别灵活组合，帮助电商、金融、物流、出行与 SaaS 团队在不同时段获得稳定的支撑。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="服务场景筛选">
+        <button class="chip active" data-filter="all">全部场景</button>
+        <button class="chip" data-filter="cs">全天候客服</button>
+        <button class="chip" data-filter="ops">7x24 运维值守</button>
+        <button class="chip" data-filter="night">夜间巡检</button>
+        <button class="chip" data-filter="bc">业务连续性</button>
+        <div class="search-box">
+          <label class="sr-only" for="svcSearch" style="position:absolute;left:-9999px">搜索服务</label>
+          <input id="svcSearch" type="search" placeholder="搜索服务关键词，如 夜间、巡检">
+          <button type="button" id="svcSearchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示 6 项服务，涵盖全天候客服、夜间值守与应急响应。</p>
+
+      <div class="cards" id="serviceCards">
+
+        <article class="card" data-cat="cs" data-keywords="客服 在线 售前 售后 全天候">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70"
+                 alt="全天候在线客服人员佩戴耳麦处理7x24小时不打烊服务的客户咨询" width="800" height="500" loading="lazy">
+            <span class="card-tag">全天候客服</span>
+          </div>
+          <div class="card-body">
+            <h3>全天候客服坐席</h3>
+            <p>覆盖售前咨询、订单异常、退换货与投诉受理，支持电话、在线会话与工单三条通道并行。夜间班次同样配置独立小组，避免"留言等天亮"的断层体验。</p>
+            <div class="card-meta">
+              <span>响应 ≤ 38 秒</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ops" data-keywords="运维 值守 监控 告警 7x24">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70"
+                 alt="运维工程师在监控大屏前查看7x24运维值守平台的实时告警面板" width="800" height="500" loading="lazy">
+            <span class="card-tag">运维值守</span>
+          </div>
+          <div class="card-body">
+            <h3>7×24 运维值守</h3>
+            <p>基于指标基线与异常检测的告警过滤，把噪声压到可处理范围。值守工程师在告警触发后同步介入，执行标准化预案或升级专家会诊，缩短平均恢复时间。</p>
+            <div class="card-meta">
+              <span>告警过滤率 82%</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-keywords="夜间 巡检 排班 交接">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70"
+                 alt="凌晨时分的办公区里值守人员正在进行夜间巡检与班次交接记录" width="800" height="500" loading="lazy">
+            <span class="card-tag">夜间巡检</span>
+          </div>
+          <div class="card-body">
+            <h3>夜间定时巡检与交接</h3>
+            <p>每晚三个固定巡检窗口，逐项核查核心链路、批量任务与存储水位。巡检结果形成书面交接单，次日班次接手即可看到完整上下文，减少重复沟通。</p>
+            <div class="card-meta">
+              <span>每晚 3 轮巡检</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bc" data-keywords="业务连续性 应急 预案 演练">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70"
+                 alt="团队围绕业务连续性预案开展7x24小时应急响应演练会议" width="800" height="500" loading="lazy">
+            <span class="card-tag">业务连续性</span>
+          </div>
+          <div class="card-body">
+            <h3>业务连续性保障</h3>
+            <p>针对核心交易链路制定分级预案，明确触发条件与决策权限。每季度开展一次无脚本演练，验证夜间路径是否真正可用，并把改进项落到具体责任人。</p>
+            <div class="card-meta">
+              <span>季度演练 1 次</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>61</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cs" data-keywords="投诉 升级 舆情 夜间 客服">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70"
+                 alt="客服主管与值班经理讨论夜间升级工单与7x24小时服务处理流程" width="800" height="500" loading="lazy">
+            <span class="card-tag">升级处理</span>
+          </div>
+          <div class="card-body">
+            <h3>夜间升级与舆情响应</h3>
+            <p>高优先级投诉与负面舆情在夜间同样设有升级路径，值班经理可即时调用资源并给出临时处置方案，避免问题在无人值守时段发酵扩散。</p>
+            <div class="card-meta">
+              <span>升级通道常开</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>53</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ops" data-keywords="数据 备份 灾难恢复 值守">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=70"
+                 alt="数据中心机柜在深夜保持运行，支撑7x24小时不打烊服务的数据备份与恢复" width="800" height="500" loading="lazy">
+            <span class="card-tag">数据保障</span>
+          </div>
+          <div class="card-body">
+            <h3>数据备份与恢复值守</h3>
+            <p>备份任务、恢复演练与异地副本校验纳入常态值守范围。夜间任务失败自动重试并通知值守人员，确保关键时刻拿得出、能恢复。</p>
+            <div class="card-meta">
+              <span>异地副本校验</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>47</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的服务场景。可尝试更换关键词，例如"夜间""巡检""客服"，或点击"全部场景"恢复完整列表。</p>
+    </div>
+  </section>
+
+  <!-- STRENGTH -->
+  <section id="strength" aria-labelledby="strengthTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Capability</span>
+        <h2 id="strengthTitle">支撑全年无休的底层能力</h2>
+        <p>7x24小时不打烊服务的难点不在"有人"，而在"稳定地有人、有人能决策、决策能落地"。我们把人力、工具与流程三条线并行建设，让全天候承诺具备可验证的支撑。</p>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="num">1,200<span>+</span></div>
+          <p>经过夜间场景训练的常驻值守人员</p>
+        </div>
+        <div class="stat">
+          <div class="num">38<span>秒</span></div>
+          <p>全年平均首次人工响应时长</p>
+        </div>
+        <div class="stat">
+          <div class="num">99.98<span>%</span></div>
+          <p>值守通道月度可用性实测结果</p>
+        </div>
+        <div class="stat">
+          <div class="num">24<span>h</span></div>
+          <p>重点事件闭环反馈最长时限</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="alt-bg" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="processTitle">一次夜间报障的完整闭环</h2>
+        <p>下面这条路径来自真实值守记录。它展示了一个凌晨发生的故障，如何在无人催促的情况下完成发现、处置、恢复与复盘，这也是全天候客服与运维值守协同的常态。</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item">
+          <time datetime="2026-12-03T02:14">02:14 告警触发</time>
+          <h3>监控发现核心接口异常</h3>
+          <p>告警进入值守平台后被自动聚类，去重后仅保留一条高优先级事件，避免夜间被同类消息反复打断判断。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-12-03T02:16">02:16 人工确认</time>
+          <h3>值守工程师接单并定位范围</h3>
+          <p>两分钟内完成首次人工确认，比对最近变更记录与依赖链路，初步判断为上游限流策略生效导致的请求堆积。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-12-03T02:22">02:22 分级升级</time>
+          <h3>升级至二线并同步客户侧值班</h3>
+          <p>按预案触发二线会诊，同时通过客户侧值班通道同步情况，确保业务方在半睡半醒间也能拿到清晰的当前状态。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-12-03T02:39">02:39 临时缓解</time>
+          <h3>恢复策略生效，指标回落</h3>
+          <p>调整限流阈值并启用备用路由，错误率在十分钟内回落到基线附近，业务侧感知到的主要页面恢复正常。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-12-03T06:05">06:05 交接与复盘</time>
+          <h3>形成书面记录并进入改进清单</h3>
+          <p>早班接手时拿到完整时间线与待办项，根因分析在当日 12 点前完成，改进任务排入下一迭代。夜间处理不留下悬空尾巴。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="newsTitle">全天候服务行业动态与观察</h2>
+        <p>围绕夜间经济、跨境业务与高并发场景，我们持续记录与不打烊服务相关的观察，帮助团队判断自己在什么时间最需要被接住。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70"
+               alt="深夜时段仍在运营的业务场景，体现7x24小时不打烊服务的真实需求" width="1000" height="500" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+            <h3>夜间订单占比抬升，全天候客服正在从"应急选项"变成"基础配置"</h3>
+            <p>跨境交易与即时零售的扩张，让凌晨时段的咨询量在多个行业中呈现明显增长。调研显示，当夜间咨询得不到及时回应时，用户完成下单的比例会显著下降。也正因如此，越来越多团队开始把7x24小时不打烊服务写入服务承诺，而不是等到旺季临时加派人力。真正有效率的做法是把夜间班次与白天同等对待：清晰的交接标准、可查的响应记录，以及对高优先级问题的即时升级权限。只有这样，"全天候"才不仅仅是一句宣传语，而是一套能够被检验的运行能力。</p>
+            <div class="card-meta" style="border-top:1px dashed var(--line);padding-top:.8rem">
+              <span>星衡云服 服务观察组</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span>86</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <div class="news-side">
+          <a class="news-mini" href="#news" aria-label="阅读：夜间值守排班如何避免疲劳导致的漏判">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h4>夜间值守排班如何避免疲劳导致的漏判</h4>
+            <p>四班三运转、强制轮休与双人复核，是把错误率压下来的三个关键动作。</p>
+          </a>
+          <a class="news-mini" href="#news" aria-label="阅读：节假日不打烊，服务承诺如何兑现">
+            <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+            <h4>节假日不打烊，服务承诺如何兑现</h4>
+            <p>大促与节假日叠加时，靠临时招募很难保证质量，需要提前锁定弹性人力池。</p>
+          </a>
+          <a class="news-mini" href="#news" aria-label="阅读：告警太多反而无人值守的悖论">
+            <time datetime="2026-10-31">2026 年 10 月 31 日</time>
+            <h4>告警太多，反而等于无人值守</h4>
+            <p>先做聚类与优先级排序，让值班人员只处理真正需要人类判断的事件。</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于全天候服务的常见疑问</h2>
+        <p>接入之前，多数团队最关心的是夜间响应是否可靠、费用是否难以控制，以及如何与内部值班体系衔接。以下问题来自实际咨询记录。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            夜间值班的人力真的与白天一致吗？
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>是的。夜间班次按固定比例配置独立小组，并保留值班经理的处理权限，不依赖"白天再处理"。排班采用四班三运转，确保每组成员都有完整轮休，避免长时间连续值守带来的判断力下降。值守记录会按周统计夜间首次响应时长与一次性解决率，作为班组考核项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            7x24小时不打烊服务和普通外包客服有什么区别？
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>核心差别在于决策权与闭环标准。普通外包更多承担记录与转述，遇到复杂问题等待甲方上班处理；而全天候服务在接入阶段就约定升级条件，值班人员可以按预案执行临时处置并直接联系二线专家，最终以恢复结果而非"已转交"作为闭环依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            非工作日的故障如何保证响应时效？
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>节假日与周末采用与工作日相同的分级响应标准，高优先级事件平均 38 秒首次人工响应。若遇大促、跨年等高负载时段，会额外启用弹性人力池与专项值守群，把关键链路单独拉出监控视图，缩短定位路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            夜间处理的问题如何留痕？
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>每次服务都会生成包含发现时间、处置动作、恢复时间与责任人的记录，并在次日早班交接时同步给客户对接人。涉及根因的问题会在当日进入改进清单，指定负责人与完成时间，避免同类问题在下一个夜间重复出现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            费用是怎么计算的，会不会夜间加价很多？
+            <span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>采用服务等级加人力的组合计价：基础包覆盖全天候通道与标准响应，超出约定事件量后按阶梯计费。夜间与节假日不设额外的高倍加价，而是在接入前把峰值场景说清楚，用可预期的方式管理预算，避免账单出现难以解释的波动。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">把最脆弱的时间段，交给一支不会睡着的团队</h2>
+          <p>告诉我们你的业务高峰时段、核心链路与当前值班现状，我们会在两个工作日内给出一份可落地的全天候服务方案与试点安排。</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#contact" id="openSubmit">提交接入意向</a>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <h3>方案包含</h3>
+          <ul>
+            <li>分时段值守人力与排班建议</li>
+            <li>告警分级规则与升级路径设计</li>
+            <li>夜间巡检清单与交接模板</li>
+            <li>试点期响应时效与复盘指标</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>星衡云服</h4>
+        <p>专注于7x24小时不打烊服务与全天候运维值守，为在线业务提供全年无休的在线支持与业务连续性保障。</p>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#services">全天候客服坐席</a></li>
+          <li><a href="#services">7×24 运维值守</a></li>
+          <li><a href="#services">夜间巡检与交接</a></li>
+          <li><a href="#services">业务连续性保障</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#strength">值守实力</a></li>
+          <li><a href="#process">响应流程</a></li>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>全天候通道</h4>
+        <ul>
+          <li><a href="#contact">接入咨询与方案预约</a></li>
+          <li><a href="#contact">紧急事件升级通道</a></li>
+          <li><span class="footer-live"><span class="dot" aria-hidden="true"></span>当前值守中 · 全年无休</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星衡云服 · 7x24小时不打烊服务</span>
+      <span>全天候热线持续开放 · 更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar">
+  <button class="tool-btn" type="button" id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button class="tool-btn to-top" type="button" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿/接入弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="submitTitle">提交接入意向</h3>
+      <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    </div>
+    <form class="modal-body" id="submitForm">
+      <div class="field">
+        <label for="fName">联系人</label>
+        <input id="fName" name="name" type="text" placeholder="请填写姓名或岗位" required>
+      </div>
+      <div class="field">
+        <label for="fTime">最需要值守的时段</label>
+        <input id="fTime" name="time" type="text" placeholder="例如 22:00 至次日 08:00">
+      </div>
+      <div class="field">
+        <label for="fMsg">业务情况简述</label>
+        <textarea id="fMsg" name="msg" rows="3" placeholder="描述当前值班现状与希望解决的夜间问题"></textarea>
+      </div>
+      <div class="modal-foot" style="padding:0">
+        <button class="btn btn-line" type="button" data-close>取消</button>
+        <button class="btn btn-brand" type="submit">提交意向</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="reportTitle">反馈与举报</h3>
+      <button class="close" type="button" data-close aria-label="关闭">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="field">
+        <label for="rType">问题类型</label>
+        <input id="rType" type="text" value="服务响应时效异常" readonly>
+      </div>
+      <div class="field">
+        <label for="rText">补充说明</label>
+        <textarea id="rText" rows="3" placeholder="请描述发生时间与具体情况，我们会安排专人核查"></textarea>
+      </div>
+      <div class="modal-foot" style="padding:0">
+        <button class="btn btn-line" type="button" data-close>取消</button>
+        <button class="btn btn-brand" type="button" id="reportSend">提交反馈</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星衡云服",
+  "url": "https://example.com",
+  "description": "提供7x24小时不打烊服务，包含全天候客服、7x24运维值守、夜间巡检与业务连续性保障。",
+  "serviceType": "7x24小时不打烊服务",
+  "areaServed": "全国",
+  "openingHours": "Mo-Su 00:00-24:00",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "全天候在线支持",
+    "availableLanguage": "zh-CN",
+    "hoursAvailable": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "24:00"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星衡云服 · 7x24小时不打烊服务",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "夜间值班的人力真的与白天一致吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "夜间班次按固定比例配置独立小组并保留值班经理处理权限，采用四班三运转确保轮休，响应时长与服务记录按周考核。"}
+    },
+    {
+      "@type": "Question",
+      "name": "7x24小时不打烊服务和普通外包客服有什么区别？",
+      "acceptedAnswer": {"@type": "Answer", "text": "关键在于决策权与闭环标准，值班人员可按预案执行临时处置并直接联系二线专家，以恢复结果作为闭环依据。"}
+    },
+    {
+      "@type": "Question",
+      "name": "非工作日的故障如何保证响应时效？",
+      "acceptedAnswer": {"@type": "Answer", "text": "节假日与周末采用与工作日相同的分级响应标准，高优先级事件平均38秒首次人工响应，并启用弹性人力池专项值守。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ===== 移动端导航折叠 ===== */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ===== 导航当前项 ===== */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var inNav = a.classList.contains('nav-cta');
+      if(inNav) return;
+      a.classList.toggle('active', current !== null && a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* ===== 服务筛选 + 搜索 ===== */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceCards .card'));
+  var searchInput = document.getElementById('svcSearch');
+  var searchBtn = document.getElementById('svcSearchBtn');
+  var hint = document.getElementById('filterHint');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(visible === 0){
+      hint.textContent = '没有符合条件的服务场景，可更换关键词或切换分类。';
+    }else{
+      hint.textContent = '当前显示 ' + visible + ' 项服务' + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ===== 点赞 / 收藏 ===== */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numSpan = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numSpan.textContent, 10) || 0;
+      numSpan.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* ===== FAQ 折叠 ===== */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open').forEach(function(item){
+      var a = item.querySelector('.faq-a');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+  /* ===== 复制链接 ===== */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href).then(function(){
+      showToast('页面链接已复制到剪贴板');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  /* ===== 分享提示 ===== */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '星衡云服 · 7x24小时不打烊服务，全年无休的在线支持与值守保障。',
+        url: window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('已生成分享链接，可点击“复制本页链接”后转发');
+    }
+  });
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+  /* ===== 弹窗控制 ===== */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(el){
+    el.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(el){
+    el.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(submitModal);
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeModal(btn.closest('.modal-mask'));
+    });
+  });
+  [submitModal, reportModal].forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(closeModal);
+    }
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(submitModal);
+    this.reset();
+    showToast('意向已提交，我们将在两个工作日内联系你');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    closeModal(reportModal);
+    document.getElementById('rText').value = '';
+    showToast('反馈已收到，核查结果将同步给你');
+  });
+
+  /* ===== 卡片事件委托：举报入口（双击卡片标题） ===== */
+  document.getElementById('serviceCards').addEventListener('dblclick', function(e){
+    if(e.target.closest('button')) return;
+    if(e.target.closest('.card')) openModal(reportModal);
+  });
+})();
+</script>
+</body>
+</html>
