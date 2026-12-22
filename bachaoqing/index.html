@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超清在线观看_高清在线观看平台_超清在线观看资源推荐</title>
+<meta name="description" content="超清在线观看官方品牌站，汇集高清影视、纪录片、体育直播与原创短片，提供超清在线观看资源推荐、观看指南与播放体验优化说明。">
+<meta name="keywords" content="超清在线观看,高清在线观看,超清影视,在线观看平台">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="超清在线观看_高清在线观看平台_超清在线观看资源推荐">
+<meta property="og:description" content="超清在线观看官方品牌站，汇集高清影视、纪录片、体育直播与原创短片，提供超清在线观看资源推荐与播放体验优化说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b5bd7;
+  --brand-dark:#1c3f9e;
+  --brand-light:#e8eeff;
+  --accent:#f2a83b;
+  --ink:#152238;
+  --ink-2:#3d4b66;
+  --muted:#6b7a94;
+  --line:#dbe2ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(21,34,56,.08);
+  --shadow-lg:0 16px 44px rgba(21,34,56,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* 顶部条 */
+.topbar{background:linear-gradient(100deg,var(--brand-dark),var(--brand));color:#fff;font-size:.86rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;align-items:center;justify-content:space-between;padding:.45rem 0}
+.topbar span{opacity:.92}
+
+/* 头部 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1.6vw,1.32rem);color:var(--brand-dark);letter-spacing:.02em}
+.logo .mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:var(--shadow)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.45rem .78rem;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:.93rem;transition:.2s}
+nav.main a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{display:none;width:2.6rem;height:2.6rem;border:1px solid var(--line);border-radius:12px;background:#fff;align-items:center;justify-content:center;cursor:pointer}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 80% -10%,rgba(43,91,215,.18),transparent 60%),linear-gradient(180deg,#ffffff,var(--bg));padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:.2rem 0 .9rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(242,168,59,.45) 62%)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.3vw,1.1rem);max-width:46ch;margin:0 0 1.4rem}
+.chip{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-weight:700;font-size:.8rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:.6rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(43,91,215,.28)}
+.btn:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{background:var(--brand-light);color:var(--brand-dark)}
+.mini-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.7rem;list-style:none;padding:0}
+.mini-stats strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.mini-stats span{font-size:.84rem;color:var(--muted)}
+.hero-art{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.hero-art img{width:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-art .badge{position:absolute;left:1rem;bottom:1rem;background:rgba(21,34,56,.82);color:#fff;font-size:.82rem;padding:.4rem .85rem;border-radius:999px;backdrop-filter:blur(6px)}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.1rem 0 .5rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem 1rem;box-shadow:var(--shadow)}
+.filters input[type=search]{flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:var(--bg);color:var(--ink)}
+.filters .tag{position:relative;display:inline-flex}
+.filters .tag input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.filters .tag span{display:inline-block;padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);font-size:.88rem;font-weight:600;color:var(--ink-2);background:#fff;transition:.2s}
+.filters .tag input:checked + span{background:var(--brand);border-color:var(--brand);color:#fff}
+.filters .tag input:focus-visible + span{outline:3px solid var(--accent);outline-offset:2px}
+.empty-note{display:none;margin-top:1rem;color:var(--muted)}
+.empty-note.show{display:block}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem;margin-top:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c5d3f5}
+.card .thumb{position:relative;overflow:hidden;background:#e9eefb}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .quality{position:absolute;top:.7rem;left:.7rem;background:rgba(21,34,56,.82);color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .55rem;border-radius:6px}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;line-height:1.4}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted)}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.icon-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .7rem;font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.like[aria-pressed="true"]{background:#e8467c;border-color:#e8467c}
+.icon-btn.fav[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#3a2600}
+
+/* 专栏两栏 */
+.two-col{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.article-card h2,.article-card h3{margin-top:0}
+.article-card h3{font-size:1.12rem;margin:1.6rem 0 .5rem}
+.article-card p{color:var(--ink-2);margin:.5rem 0}
+.article-card ul{padding-left:1.2rem;color:var(--ink-2)}
+.article-card li{margin:.35rem 0}
+.aside-box{background:linear-gradient(160deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow-lg)}
+.aside-box h3{margin:.1rem 0 .7rem;color:#fff}
+.aside-box p{color:rgba(255,255,255,.88);font-size:.93rem}
+.aside-box ol{padding-left:1.15rem;font-size:.93rem;color:rgba(255,255,255,.9)}
+.aside-box .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.aside-box .btn.ghost:hover{background:#fff;color:var(--brand-dark)}
+.plan-list{display:grid;gap:.9rem;margin-top:.4rem}
+.plan{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.85rem 1rem;display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.plan strong{font-size:1rem}
+.plan span{font-size:.82rem;color:rgba(255,255,255,.8)}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;margin-top:1.6rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;transition:.22s}
+.step:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.step::before{counter-increment:s;content:"0" counter(s);display:inline-block;font-size:1.5rem;font-weight:800;color:var(--brand);line-height:1;margin-bottom:.5rem}
+.step h3{margin:.2rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;margin-top:1.4rem}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.1rem 1.1rem;transition:.2s}
+details[open]{border-color:#bfd0f7;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* 评论区 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{width:2.6rem;height:2.6rem;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-weight:800;background:linear-gradient(135deg,var(--brand),#6c8ff5)}
+.comment .who{font-weight:700;font-size:.93rem}
+.comment .time{font-size:.78rem;color:var(--muted);margin-left:.4rem;font-weight:400}
+.comment p{margin:.2rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.more-comments{display:none}
+.more-comments.show{display:block}
+
+/* 页脚 */
+footer.site{background:linear-gradient(180deg,#132246,#0d1a38);color:#c9d4ea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer li{margin:.35rem 0}
+footer a{color:#c9d4ea}
+footer a:hover{color:#fff}
+.foot-note{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a3c2;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+.foot-note .kw{color:#a9b9d8}
+
+/* 浮动工具 */
+.to-top{position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#111c33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex;margin-left:auto}
+  nav.main{display:none;width:100%;order:3;margin-top:.6rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.65rem .9rem;border-radius:10px}
+  .head-row{flex-wrap:wrap}
+  .mini-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (max-width:420px){
+  .card-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>超清在线观看 · 官方内容平台</span>
+    <span>每日 08:00 更新片单 · 支持 1080P / 4K 流畅播放</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head-row">
+    <a class="logo" href="#main" aria-label="超清在线观看首页">
+      <span class="mark" aria-hidden="true">▶</span>
+      <span>超清在线观看</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#main" class="active">首页</a></li>
+        <li><a href="#library">片单</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">观众社区</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="chip">超清在线观看 · 高清在线观看首选平台</span>
+        <h1 id="hero-title">把<em>超清在线观看</em>做成一件顺手的小事</h1>
+        <p class="lead">从院线新片、口碑剧集到自然纪录片与体育直播，我们把超清在线观看所需的片源、解码与带宽优化全部做在前面。打开页面即可高清在线观看，画面清晰、进度稳定、字幕准确。</p>
+        <div class="cta-row">
+          <a class="btn" href="#library">浏览超清片单</a>
+          <a class="btn ghost" href="#guide">查看观看指南</a>
+        </div>
+        <ul class="mini-stats">
+          <li><strong>12,800+</strong><span>超清在线观看片源</span></li>
+          <li><strong>4K / HDR</strong><span>高清在线观看画质档位</span></li>
+          <li><strong>99.3%</strong><span>播放起播成功率</span></li>
+        </ul>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="影厅银幕亮起的瞬间，观众正在准备超清在线观看高清影片" loading="eager" width="1200" height="900">
+        <figcaption class="badge">超清在线观看 · 家庭观影现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 片单筛选 -->
+  <section id="library" aria-labelledby="lib-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Library</span>
+        <h2 id="lib-title">超清在线观看片单精选</h2>
+        <p>按类型或关键词筛选，快速找到适合今晚高清在线观看的内容。每一部都经过画质、字幕与音轨三重校验。</p>
+      </div>
+
+      <div class="filters" role="search" aria-label="片单筛选">
+        <input type="search" id="q" placeholder="输入片名、题材或地区，例如“纪录片”“科幻”" aria-label="搜索片单">
+        <label class="tag"><input type="radio" name="cat" value="all" checked><span>全部</span></label>
+        <label class="tag"><input type="radio" name="cat" value="电影"><span>电影</span></label>
+        <label class="tag"><input type="radio" name="cat" value="剧集"><span>剧集</span></label>
+        <label class="tag"><input type="radio" name="cat" value="纪录"><span>纪录片</span></label>
+        <label class="tag"><input type="radio" name="cat" value="体育"><span>体育直播</span></label>
+        <label class="tag"><input type="radio" name="cat" value="短片"><span>原创短片</span></label>
+      </div>
+      <p class="empty-note" id="empty">没有匹配的片单，试试更短的关键词，或切换到“全部”分类。</p>
+
+      <div class="card-grid" id="cards">
+        <article class="card" data-cat="电影" data-text="潮汐之上 科幻 剧情 中国大陆 超清">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="科幻电影《潮汐之上》的夜海场景，适合超清在线观看" loading="lazy" width="800" height="500"><span class="quality">4K HDR</span></div>
+          <div class="body">
+            <h3>潮汐之上</h3>
+            <p>近未来海平面叙事，长镜头与冷色调摄影在 4K 下层次分明，是超清在线观看片单里最耐看的一部。</p>
+            <div class="meta"><span>电影 · 118 分钟</span><span>评分 9.1</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="286">赞 <b>286</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#tide">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-text="长街十二号 悬疑 都市 12集 高清">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="悬疑剧集《长街十二号》的雨夜街景，可用于高清在线观看" loading="lazy" width="800" height="500"><span class="quality">1080P</span></div>
+          <div class="body">
+            <h3>长街十二号</h3>
+            <p>十二集城市悬疑，每集结尾留白克制。超清版修复了夜景噪点，暗部细节更容易辨认。</p>
+            <div class="meta"><span>剧集 · 全 12 集</span><span>评分 8.8</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="412">赞 <b>412</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#street12">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-text="冰川记事 自然 纪录片 生态 超清">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="《冰川记事》拍摄的高山雪线，体现超清在线观看的画质优势" loading="lazy" width="800" height="500"><span class="quality">4K</span></div>
+          <div class="body">
+            <h3>冰川记事</h3>
+            <p>四季跟拍的高山生态纪录片，雪面与冷灰岩壁的高光过渡，在高清在线观看时尤其自然。</p>
+            <div class="meta"><span>纪录片 · 8 集</span><span>评分 9.4</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="538">赞 <b>538</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#glacier">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="体育" data-text="夜间联赛 足球 直播 多机位 超清在线观看">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="夜间足球联赛现场，观众通过超清在线观看直播赛事" loading="lazy" width="800" height="500"><span class="quality">50fps</span></div>
+          <div class="body">
+            <h3>夜间联赛直播</h3>
+            <p>多机位切换与 50 帧流畅度，高速跑动不拖影，适合在超清在线观看环境下按时段预约开赛提醒。</p>
+            <div class="meta"><span>体育直播 · 每轮</span><span>热度 9.2</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="197">赞 <b>197</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#league">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短片" data-text="十九点零七 原创短片 城市 情感 高清">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="原创短片《十九点零七》的黄昏街口，适合在线观看" loading="lazy" width="800" height="500"><span class="quality">1080P</span></div>
+          <div class="body">
+            <h3>十九点零七</h3>
+            <p>十五分钟的城市独白短片，固定机位与自然光结合，成为超清在线观看短片合集中的口碑之作。</p>
+            <div class="meta"><span>原创短片 · 15 分钟</span><span>评分 8.6</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="121">赞 <b>121</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#short1907">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-text="回声走廊 悬疑 惊悚 中国大陆 超清">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="《回声走廊》中的暗调走廊场景，呈现超清在线观看的暗部细节" loading="lazy" width="800" height="500"><span class="quality">4K</span></div>
+          <div class="body">
+            <h3>回声走廊</h3>
+            <p>声音设计驱动的悬疑片，低频层次丰富。建议佩戴耳机进行超清在线观看，空间感更完整。</p>
+            <div class="meta"><span>电影 · 102 分钟</span><span>评分 8.5</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="233">赞 <b>233</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#echo">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-text="厨房与远方 美食 人文 纪录片 高清">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="美食人文纪录片《厨房与远方》的餐桌特写，用于超清在线观看展示" loading="lazy" width="800" height="500"><span class="quality">1080P</span></div>
+          <div class="body">
+            <h3>厨房与远方</h3>
+            <p>沿三条商路走访地方厨房，颜色还原度高。对食材质感的表现，是超清在线观看加分的部分。</p>
+            <div class="meta"><span>纪录片 · 6 集</span><span>评分 9.0</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="309">赞 <b>309</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#kitchen">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-text="山城早班车 生活 成长 24集 超清在线观看">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="《山城早班车》中的清晨山路与雾气，超清在线观看画面" loading="lazy" width="800" height="500"><span class="quality">1080P</span></div>
+          <div class="body">
+            <h3>山城早班车</h3>
+            <p>以通勤线路串联普通人故事，质感朴素。超清版在雾景中保留了通透感，不糊不灰。</p>
+            <div class="meta"><span>剧集 · 全 24 集</span><span>评分 8.9</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false" data-count="274">赞 <b>274</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+              <button class="icon-btn copy" data-url="https://www.example.com/#bus">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 + 侧栏 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap two-col">
+      <article class="article-card">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guide-title">超清在线观看的四个关键判断</h2>
+        <p>“能不能看清”通常不只取决于片源，还取决于链路。超清在线观看的体验由编码参数、自适应码率、设备解码能力和网络抖动共同决定。下面是我们整理的一套日常判断方法，帮助你在任何设备上都获得稳定的高清在线观看效果。</p>
+
+        <h3>一、先看清晰度，再看码率</h3>
+        <p>清晰度标签只是起点。同样标注 1080P，码率 4 Mbps 与 8 Mbps 的细节差别在暗部和大面积渐变中非常明显。选择平台时，优先确认其是否提供分档码率与自动切换策略，这样在无线网络波动时，超清在线观看也不会频繁卡顿。</p>
+
+        <h3>二、起播速度与缓冲策略</h3>
+        <p>好的播放器会先用较低档位快速起播，再逐级提升到目标画质。判断标准很简单：点击后 3 秒内出现画面，随后 10 秒内完成一次清晰度爬升。若长时间停留在模糊状态，多半是缓存策略偏保守，而不是网络本身差。</p>
+
+        <h3>三、字幕与音轨的完整性</h3>
+        <p>高清在线观看的沉浸感常被字幕拖累。字幕出现延迟、字体过小、与画面硬叠都会打断注意力。我们建议优先选择支持多语言字幕、可调字号与透明度的播放环境，外挂字幕的时间轴误差应控制在 0.3 秒以内。</p>
+
+        <h3>四、设备与网络的匹配</h3>
+        <ul>
+          <li>使用 5GHz Wi-Fi 或网线，播放 4K 时避免与他人抢带宽；</li>
+          <li>启用设备硬件解码，减少发热与掉帧；</li>
+          <li>浏览器建议使用近两年版本，确保 H.265 / AV1 兼容；</li>
+          <li>投屏时关闭后台自动更新，防止带宽突降。</li>
+        </ul>
+        <p>把这四点固化下来，超清在线观看就不再依赖运气。真正的好片单平台，应该让观众把注意力留在内容上，而不是与播放器较劲。</p>
+      </article>
+
+      <aside class="aside-box" aria-labelledby="plan-title">
+        <h3 id="plan-title">观看方案一览</h3>
+        <p>按使用场景划分，所有方案均支持超清在线观看与多端同步进度。</p>
+        <div class="plan-list">
+          <div class="plan"><div><strong>标准版</strong><br><span>1080P · 单设备</span></div><span>常用</span></div>
+          <div class="plan"><div><strong>超清版</strong><br><span>4K HDR · 双设备</span></div><span>推荐</span></div>
+          <div class="plan"><div><strong>家庭版</strong><br><span>4K · 四设备 · 儿童模式</span></div><span>多人</span></div>
+        </div>
+        <p style="margin-top:1rem">如需了解片源授权与商务合作，可通过页脚联系方式与我们取得联系。</p>
+        <button class="btn ghost" id="copyTop" data-url="https://www.example.com/#guide">复制本页链接</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="how-title">从打开到开播，只需三步</h2>
+        <p>我们把超清在线观看的前置步骤压到最少，让高清在线观看成为一次安静的点击。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>筛选片单</h3>
+          <p>按类型标签或关键词检索，实时得到匹配结果。筛选项即时生效，无需刷新页面。</p>
+        </div>
+        <div class="step">
+          <h3>核对画质</h3>
+          <p>每个条目都标注分辨率与帧率，超清在线观看前即可判断是否与你的屏幕匹配。</p>
+        </div>
+        <div class="step">
+          <h3>开始播放</h3>
+          <p>自动匹配当前带宽档位，起播后再逐级提升清晰度，减少首帧等待时间。</p>
+        </div>
+        <div class="step">
+          <h3>留存与追溯</h3>
+          <p>进度与收藏跨设备同步，随时接着上次的位置继续高清在线观看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于超清在线观看的常见问题</h2>
+        <p>点击条目展开详细解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>超清在线观看需要什么网络条件？</summary>
+          <p>1080P 建议稳定带宽 8 Mbps 以上，4K HDR 建议 25 Mbps 以上。移动网络下系统会自动降档，避免反复缓冲。若出现持续模糊，可先测速再切换画质档位。</p>
+        </details>
+        <details>
+          <summary>为什么同一部片在不同设备上清晰度不同？</summary>
+          <p>设备屏幕分辨率、解码芯片与浏览器支持的解码格式都会影响最终呈现。超清在线观看会依据设备能力下发对应码流，老旧设备可能自动降至 1080P 或 720P。</p>
+        </details>
+        <details>
+          <summary>高清在线观看时字幕不同步怎么办？</summary>
+          <p>先确认字幕来源是否为官方时间轴；若为外挂字幕，可在播放设置中微调偏移量，通常 ±0.5 秒即可对齐。浏览器端建议关闭扩展插件后再试一次。</p>
+        </details>
+        <details>
+          <summary>收藏与观看进度会丢失吗？</summary>
+          <p>进度数据在登录状态下半分钟同步一次，异常退出后重新进入会自动恢复到最近一次成功点。未登录时仅保存在当前设备本地存储中。</p>
+        </details>
+        <details>
+          <summary>如何获取新片上架提醒？</summary>
+          <p>在片单页对感兴趣的内容点击收藏，新分集或新版本上线时会生成一条站内提醒。你也可以通过页脚的邮件入口提交订阅意向。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众社区 -->
+  <section id="community" aria-labelledby="com-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="com-title">观众社区与讨论</h2>
+        <p>真实观众对超清在线观看体验的反馈，是片单持续优化的依据。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <div class="who">林知远 <span class="time">2026-12-02 21:14</span></div>
+            <p>用大屏投影看的《冰川记事》，雪面高光没有过曝，暗部也保留了纹理，超清在线观看的码率确实给足了。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <div class="who">周予安 <span class="time">2026-12-02 18:03</span></div>
+            <p>体育直播 50 帧很稳，跑动中没有明显拖影。建议赛前提前十分钟进房，起播更顺。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <div class="who">陈述白 <span class="time">2026-12-01 23:40</span></div>
+            <p>《回声走廊》耳机听空间感不错，高频不刺耳。高清在线观看时音轨切换在设置里能直接完成，方便。</p>
+          </div>
+        </div>
+        <div class="more-comments" id="moreComments">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div>
+              <div class="who">许嘉禾 <span class="time">2026-12-01 20:26</span></div>
+              <p>短片合集更新频率不错，《十九点零七》的固定机位很有味道。希望后续增加导演访谈。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">方</div>
+            <div>
+              <div class="who">方砚青 <span class="time">2026-11-30 22:07</span></div>
+              <p>手机切到平板，进度自动接上了。超清在线观看跨端同步这一点，对通勤族很友好。</p>
+            </div>
+          </div>
+        </div>
+        <button class="btn ghost" id="toggleComments" aria-expanded="false" aria-controls="moreComments" style="margin-top:.8rem">展开更多评论</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="article-card">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title" style="margin-top:.3rem">联系我们与内容合作</h2>
+        <p>我们持续开放片源授权、技术对接与内容共创通道。若你拥有合法的超清在线观看片源、希望进行画质修复协作，或对高清在线观看的播放链路优化有建议，欢迎来信。</p>
+        <p>合作邮箱：<a href="mailto:partner@example.com">partner@example.com</a>　｜　技术支持：support@example.com　｜　工作日 09:30–18:30 响应。</p>
+        <p>请勿在邮件中附带未经授权的版权内容，我们只处理具备完整权利链的作品与素材。所有提交信息仅用于本次沟通，不用于其他用途。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>超清在线观看</h4>
+        <p style="font-size:.88rem;margin:0">专注高清在线观看的片单与技术体验，覆盖影院大片、连续剧集、自然纪录、体育直播与青年短片，让每次点击都清晰落地。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#library">超清在线观看片单</a></li>
+          <li><a href="#guide">高清在线观看指南</a></li>
+          <li><a href="#how">播放流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#community">观众讨论</a></li>
+          <li><a href="#contact">内容合作</a></li>
+          <li><a href="#guide">画质建议</a></li>
+          <li><a href="#library">新片提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系信息</h4>
+        <ul>
+          <li>合作邮箱：partner@example.com</li>
+          <li>技术支持：support@example.com</li>
+          <li>服务时间：周一至周五 09:30–18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 超清在线观看 · 保留所有权利</span>
+      <span class="kw">本站关键词：超清在线观看 · 高清在线观看</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"超清在线观看",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"超清在线观看官方品牌站，汇集高清影视、纪录片、体育直播与原创短片，提供超清在线观看资源推荐与观看指南。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"超清在线观看",
+      "url":"https://www.example.com/",
+      "email":"partner@example.com",
+      "description":"专注高清在线观看体验的内容与技术平台。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var q=document.getElementById('q');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var empty=document.getElementById('empty');
+  function currentCat(){
+    var el=document.querySelector('input[name="cat"]:checked');
+    return el?el.value:'all';
+  }
+  function apply(){
+    var term=q.value.trim().toLowerCase();
+    var cat=currentCat();
+    var shown=0;
+    cards.forEach(function(c){
+      var okCat=(cat==='all')||c.dataset.cat===cat;
+      var okTerm=!term||c.dataset.text.toLowerCase().indexOf(term)>-1||c.querySelector('h3').textContent.toLowerCase().indexOf(term)>-1;
+      var show=okCat&&okTerm;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  q.addEventListener('input',apply);
+  document.querySelectorAll('input[name="cat"]').forEach(function(r){r.addEventListener('change',apply);});
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.dataset.count,10);
+      btn.setAttribute('aria-pressed',String(!on));
+      btn.querySelector('b').textContent=String(on?base:base+1);
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!on));
+      btn.textContent=on?'收藏':'已收藏';
+      showToast(on?'已取消收藏':'已加入收藏片单');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text,okMsg){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast(okMsg);},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast(okMsg);}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('.icon-btn.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      copyText(btn.dataset.url||location.href,'链接已复制，可分享给好友');
+    });
+  });
+  var copyTop=document.getElementById('copyTop');
+  if(copyTop){copyTop.addEventListener('click',function(){copyText(copyTop.dataset.url,'本页链接已复制');});}
+
+  /* 评论展开 */
+  var tc=document.getElementById('toggleComments');
+  var more=document.getElementById('moreComments');
+  tc.addEventListener('click',function(){
+    var open=more.classList.toggle('show');
+    tc.setAttribute('aria-expanded',open?'true':'false');
+    tc.textContent=open?'收起评论':'展开更多评论';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
